@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Venkatraman Se | OTC Accounts Receivable Professional</title>
+<meta name="description" content="Venkatraman Se - 7.5 years in OTC Accounts Receivable, end-to-end process lifecycle, collections, reconciliation and cash application.">
+<style>
+  :root {
+    --bg: #f6f5f2;
+    --surface: #ffffff;
+    --ink: #1d1f24;
+    --muted: #5d6270;
+    --accent: #0f766e;
+    --accent-2: #f59e0b;
+    --line: #e4e2dc;
+    --shadow: 0 10px 30px rgba(20, 24, 35, 0.08);
+    --radius: 18px;
+    box-sizing: border-box;
+    padding-top: env(safe-area-inset-top, 0px);
+    padding-bottom: env(safe-area-inset-bottom, 0px);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #0e1116;
+      --surface: #161b22;
+      --ink: #e8eaf0;
+      --muted: #9aa3b2;
+      --accent: #2dd4bf;
+      --accent-2: #fbbf24;
+      --line: #272d37;
+      --shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #0e1116;
+    --surface: #161b22;
+    --ink: #e8eaf0;
+    --muted: #9aa3b2;
+    --accent: #2dd4bf;
+    --accent-2: #fbbf24;
+    --line: #272d37;
+    --shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+  }
+  * { margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; scroll-padding-top: 90px; color-scheme: light dark; }
+  body {
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    background: var(--bg);
+    color: var(--ink);
+    line-height: 1.6;
+    min-height: 100%;
+  }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .wrap { max-width: 1040px; margin: 0 auto; padding: 0 22px; }
+
+  /* Nav */
+  nav.top {
+    position: sticky; top: env(safe-area-inset-top, 0px); z-index: 10;
+    backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px);
+    background: color-mix(in srgb, var(--bg) 85%, transparent);
+    border-bottom: 1px solid var(--line);
+  }
+  nav.top .wrap { display: flex; align-items: center; justify-content: space-between; height: 60px; gap: 12px; }
+  .brand { font-weight: 700; letter-spacing: .3px; color: var(--ink); }
+  .brand span { color: var(--accent); }
+  .links { display: flex; gap: 18px; font-size: .92rem; }
+  .links a { color: var(--muted); }
+  .links a:hover { color: var(--accent); text-decoration: none; }
+  .theme-btn {
+    border: 1px solid var(--line); background: var(--surface); color: var(--ink);
+    border-radius: 999px; padding: 6px 12px; cursor: pointer; font-size: .85rem;
+  }
+
+  /* Hero */
+  .hero { padding: 72px 0 56px; }
+  .hero-grid { display: grid; grid-template-columns: auto 1fr; gap: 36px; align-items: center; }
+  .avatar {
+    width: 150px; height: 150px; border-radius: 50%;
+    background: linear-gradient(135deg, var(--accent), var(--accent-2));
+    display: grid; place-items: center; color: #fff;
+    font-size: 3rem; font-weight: 800; letter-spacing: 1px;
+    box-shadow: var(--shadow);
+  }
+  .eyebrow { color: var(--accent); font-weight: 600; text-transform: uppercase; letter-spacing: 2px; font-size: .8rem; }
+  h1 { font-size: clamp(2.2rem, 5vw, 3.4rem); line-height: 1.1; margin: 8px 0 12px; }
+  .role { font-size: 1.15rem; color: var(--muted); }
+  .contact { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 22px; }
+  .chip {
+    background: var(--surface); border: 1px solid var(--line); border-radius: 999px;
+    padding: 8px 14px; font-size: .9rem; color: var(--ink);
+  }
+  .chip:hover { border-color: var(--accent); text-decoration: none; }
+  .stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-top: 36px; }
+  .stat {
+    background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius);
+    padding: 18px; text-align: center; box-shadow: var(--shadow);
+  }
+  .stat b { display: block; font-size: 1.7rem; color: var(--accent); }
+  .stat small { color: var(--muted); }
+
+  /* Sections */
+  section { padding: 56px 0; }
+  .section-title { display: flex; align-items: center; gap: 12px; margin-bottom: 26px; }
+  .section-title h2 { font-size: 1.7rem; }
+  .section-title::after { content: ""; flex: 1; height: 1px; background: var(--line); }
+  .about p { font-size: 1.07rem; color: var(--ink); max-width: 780px; }
+
+  /* Timeline */
+  .timeline { position: relative; padding-left: 28px; }
+  .timeline::before {
+    content: ""; position: absolute; left: 6px; top: 6px; bottom: 6px; width: 2px;
+    background: linear-gradient(var(--accent), var(--accent-2));
+  }
+  .job { position: relative; background: var(--surface); border: 1px solid var(--line);
+    border-radius: var(--radius); padding: 24px 26px; margin-bottom: 22px; box-shadow: var(--shadow); }
+  .job::before {
+    content: ""; position: absolute; left: -28px; top: 30px; width: 14px; height: 14px; border-radius: 50%;
+    background: var(--accent); border: 3px solid var(--bg);
+  }
+  .job-head { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 16px; align-items: baseline; }
+  .job h3 { font-size: 1.2rem; }
+  .company { color: var(--accent); font-weight: 600; }
+  .period { font-size: .85rem; color: var(--muted); background: var(--bg); border: 1px solid var(--line);
+    border-radius: 999px; padding: 3px 12px; white-space: nowrap; }
+  .job ul { margin-top: 14px; padding-left: 20px; color: var(--muted); }
+  .job li { margin-bottom: 6px; }
+
+  /* Cards grid */
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 18px; }
+  .card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius);
+    padding: 22px; box-shadow: var(--shadow); }
+  .card h3 { font-size: 1.05rem; margin-bottom: 12px; }
+  .tags { display: flex; flex-wrap: wrap; gap: 8px; }
+  .tag { background: var(--bg); border: 1px solid var(--line); border-radius: 8px; padding: 6px 12px; font-size: .9rem; }
+  .tag.hl { border-color: var(--accent); color: var(--accent); font-weight: 600; }
+
+  /* Bars */
+  .bar-row { margin-bottom: 14px; }
+  .bar-row label { display: flex; justify-content: space-between; font-size: .92rem; margin-bottom: 6px; }
+  .bar { height: 8px; background: var(--bg); border-radius: 999px; overflow: hidden; border: 1px solid var(--line); }
+  .bar i { display: block; height: 100%; width: 0; border-radius: 999px;
+    background: linear-gradient(90deg, var(--accent), var(--accent-2)); transition: width 1.2s ease; }
+
+  .edu h3 { font-size: 1.1rem; }
+  .edu p { color: var(--muted); margin-top: 6px; }
+
+  /* Footer */
+  footer { border-top: 1px solid var(--line); padding: 34px 0; color: var(--muted); font-size: .9rem; }
+  footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px; }
+
+  /* Reveal animation */
+  .reveal { opacity: 0; transform: translateY(18px); transition: opacity .7s ease, transform .7s ease; }
+  .reveal.in { opacity: 1; transform: none; }
+
+  @media (max-width: 760px) {
+    .hero-grid { grid-template-columns: 1fr; text-align: center; justify-items: center; }
+    .contact { justify-content: center; }
+    .stats { grid-template-columns: 1fr; }
+    .links a:not(.keep) { display: none; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .reveal, .bar i { transition: none; }
+    html { scroll-behavior: auto; }
+  }
+</style>
+</head>
+<body>
+
+<nav class="top">
+  <div class="wrap">
+    <div class="brand">Venkatraman<span>.</span>Se</div>
+    <div class="links">
+      <a href="#about">About</a>
+      <a href="#experience">Experience</a>
+      <a href="#skills">Skills</a>
+      <a href="#education">Education</a>
+      <a href="#contact" class="keep">Contact</a>
+      <button class="theme-btn" id="themeToggle" aria-label="Toggle theme">Theme</button>
+    </div>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap hero-grid">
+    <div class="avatar" aria-hidden="true">VS</div>
+    <div>
+      <div class="eyebrow">OTC Accounts Receivable</div>
+      <h1>Venkatraman Se</h1>
+      <p class="role">Process Lead | Process Analyst | Operations Specialist</p>
+      <div class="contact">
+        <a class="chip" href="tel:+919884790063">+91 98847 90063</a>
+        <a class="chip" href="mailto:Venkat.rp7@gmail.com">Venkat.rp7@gmail.com</a>
+      </div>
+      <div class="stats">
+        <div class="stat reveal"><b>7.5+</b><small>Years of experience</small></div>
+        <div class="stat reveal"><b>3</b><small>Global employers</small></div>
+        <div class="stat reveal"><b>36</b><small>Largest team led</small></div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section id="about" class="about">
+  <div class="wrap">
+    <div class="section-title reveal"><h2>About Me</h2></div>
+    <p class="reveal">Over all 7.5 years of experience in OTC Accounts Receivable. I have handled the end-to-end process life cycle for AR OTC operations, with hands-on work across non-trade processes including customer master data, billing, collections, disputes, reconciliation, cash application, month-end reporting and bad debt reporting. I have completed multiple offshore knowledge transfers with successful go-lives, support European, Latin American and Indian B2B customers, and attend operations calls while maintaining strong client relationships.</p>
+  </div>
+</section>
+
+<section id="experience">
+  <div class="wrap">
+    <div class="section-title reveal"><h2>Experience</h2></div>
+    <div class="timeline">
+
+      <article class="job reveal">
+        <div class="job-head">
+          <div><h3>Process Lead</h3><div class="company">Capgemini Technology Services India Limited</div></div>
+          <span class="period">Dec 2021 - May 2023</span>
+        </div>
+        <ul>
+          <li>Performed OTC collection activity to recover debt from customers and understood end-to-end OTC client business operations and client value.</li>
+          <li>Handled reconciliations, settlements and other accounting activities, including cash allocation to the correct accounts.</li>
+          <li>Identified issues behind account delinquency and discussed them with management; worked with internal departments to resolve disputes by raising inquiries by dispute type.</li>
+          <li>Aligned with process SLA targets and drove stringent goals with the manager to meet month-end and year-end objectives.</li>
+          <li>Conducted RKT sessions for team members, handled weekly operational calls and team calls with client cross-training.</li>
+          <li>Resolved client billing problems and rescued accounts receivable delinquency with timely, customer-focused service.</li>
+        </ul>
+      </article>
+
+      <article class="job reveal">
+        <div class="job-head">
+          <div><h3>Process Analyst</h3><div class="company">HCL Technologies Limited</div></div>
+          <span class="period">Jan 2020 - Dec 2021</span>
+        </div>
+        <ul>
+          <li>Worked with customers to resolve queries through email and calls, and attended daily Genesis calls for customer queries.</li>
+          <li>Set up contracts and quality checks for the team; maintained the quality tracker and reported to the manager.</li>
+          <li>Ran weekly team calls, coordinated with the team and delivered KT for updates.</li>
+          <li>Connected weekly with the relationship manager on error and escalation management.</li>
+        </ul>
+      </article>
+
+      <article class="job reveal">
+        <div class="job-head">
+          <div><h3>Associate</h3><div class="company">Accenture India Private Limited</div></div>
+          <span class="period">Nov 2015 - Nov 2019</span>
+        </div>
+        <ul>
+          <li>Processed cash application allocations and daily production with 98% error-free output; met weekly and monthly targets of 100%.</li>
+          <li>Allocated remittances to invoice matching and identified unapplied and unidentified payments, resolving them with the collections team.</li>
+          <li>Performed self-audit and cross-audit after each process; took ad-hoc activities from the team lead for urgent needs.</li>
+          <li>Acted as an SME for process and operations maturity training; prepared monthly client SLA and KPI reports.</li>
+          <li>Ran daily team huddles, floor OM reviews and weekly ops calls with the client; handled escalation emails and led a 36-member team during lead absences.</li>
+          <li>Worked on Operation Maturity 4.0 with a focus on intelligent operations, SIPOC, control charts and SLA+ practices.</li>
+        </ul>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="wrap">
+    <div class="section-title reveal"><h2>Skills & Tools</h2></div>
+    <div class="grid">
+      <div class="card reveal">
+        <h3>Core Strengths</h3>
+        <div class="tags">
+          <span class="tag hl">Effective decisiveness</span>
+          <span class="tag hl">Planning</span>
+          <span class="tag hl">Time management</span>
+          <span class="tag hl">Mentoring</span>
+          <span class="tag hl">Problem-solving</span>
+          <span class="tag hl">Interpersonal skills</span>
+        </div>
+      </div>
+      <div class="card reveal">
+        <h3>Tools</h3>
+        <div class="tags">
+          <span class="tag">SAP</span>
+          <span class="tag">Oracle</span>
+          <span class="tag">Citrix Mainframe</span>
+          <span class="tag">Excel</span>
+        </div>
+      </div>
+      <div class="card reveal">
+        <h3>Focus Areas</h3>
+        <div class="bar-row"><label><span>OTC / Accounts Receivable</span><span>95%</span></label><div class="bar"><i data-w="95"></i></div></div>
+        <div class="bar-row"><label><span>Reconciliation & Cash Application</span><span>90%</span></label><div class="bar"><i data-w="90"></i></div></div>
+        <div class="bar-row"><label><span>Client & Team Leadership</span><span>85%</span></label><div class="bar"><i data-w="85"></i></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="education">
+  <div class="wrap">
+    <div class="section-title reveal"><h2>Education & Languages</h2></div>
+    <div class="grid">
+      <div class="card edu reveal">
+        <h3>Bachelor of Computer Application</h3>
+        <p>Sri Chandrasekhar Endra Saraswathi Viswa Mahavidyalaya</p>
+        <p>2012</p>
+      </div>
+      <div class="card reveal">
+        <h3>Languages</h3>
+        <div class="tags">
+          <span class="tag">Tamil: Fluent</span>
+          <span class="tag">English: Intermediate</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <div class="section-title reveal"><h2>Let's Connect</h2></div>
+    <p class="reveal" style="margin-bottom:18px;color:var(--muted)">Open to conversations about OTC accounts receivable, process leadership and operations.</p>
+    <div class="contact reveal">
+      <a class="chip" href="mailto:Venkat.rp7@gmail.com">Email: Venkat.rp7@gmail.com</a>
+      <a class="chip" href="tel:+919884790063">Call: +91 98847 90063</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>Venkatraman Se</span>
+    <span>OTC Accounts Receivable | Process Leadership</span>
+  </div>
+</footer>
+
+<script>
+  // Theme toggle (in-memory only; no browser storage)
+  (function () {
+    const root = document.documentElement;
+    const btn = document.getElementById('themeToggle');
+    const prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+    let dark = prefersDark;
+    root.setAttribute('data-theme', dark ? 'dark' : 'light');
+    btn.addEventListener('click', () => {
+      dark = !dark;
+      root.setAttribute('data-theme', dark ? 'dark' : 'light');
+    });
+  })();
+
+  // Reveal on scroll
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach((e) => {
+      if (e.isIntersecting) {
+        e.target.classList.add('in');
+        e.target.querySelectorAll('.bar i').forEach((bar) => { bar.style.width = bar.dataset.w + '%'; });
+        io.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.15 });
+  document.querySelectorAll('.reveal').forEach((el) => io.observe(el));
+</script>
+</body>
+</html>
