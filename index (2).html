@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Venkatraman Se | Accounts Receivable & OTC Process Specialist</title>
+<meta name="description" content="Portfolio and resume of Venkatraman Se, OTC Accounts Receivable specialist with 7.5 years of end-to-end process experience.">
+<style>
+  :root {
+    --bg: #f5f6f8;
+    --surface: #ffffff;
+    --text: #1d2330;
+    --muted: #5b6474;
+    --accent: #1f6feb;
+    --accent-soft: #e8f0fe;
+    --border: #e1e5ec;
+    --shadow: 0 6px 20px rgba(20, 30, 50, 0.08);
+    --radius: 14px;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #0f1420;
+      --surface: #171e2d;
+      --text: #e6eaf2;
+      --muted: #9aa4b5;
+      --accent: #5b9dff;
+      --accent-soft: #1d2a44;
+      --border: #26304a;
+      --shadow: 0 6px 20px rgba(0, 0, 0, 0.35);
+    }
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  html { scroll-behavior: smooth; scroll-padding-top: 70px; }
+
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+    padding-top: env(safe-area-inset-top, 0px);
+  }
+
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+
+  .container { max-width: 1000px; margin: 0 auto; padding: 0 22px; }
+
+  /* Navigation */
+  nav {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: var(--surface);
+    border-bottom: 1px solid var(--border);
+    backdrop-filter: blur(8px);
+  }
+  nav .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 60px;
+  }
+  .brand { font-weight: 700; color: var(--text); font-size: 1.05rem; }
+  .nav-links { display: flex; gap: 18px; list-style: none; flex-wrap: wrap; }
+  .nav-links a { color: var(--muted); font-size: 0.92rem; font-weight: 500; }
+  .nav-links a:hover, .nav-links a.active { color: var(--accent); text-decoration: none; }
+
+  /* Hero */
+  .hero {
+    padding: 72px 0 56px;
+    background: linear-gradient(135deg, var(--accent-soft), var(--surface));
+    border-bottom: 1px solid var(--border);
+  }
+  .hero-inner { display: flex; align-items: center; gap: 36px; flex-wrap: wrap; }
+  .avatar {
+    width: 140px; height: 140px; border-radius: 50%;
+    background: var(--accent); color: #fff;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 3rem; font-weight: 700; flex-shrink: 0;
+    box-shadow: var(--shadow);
+  }
+  .hero-text { flex: 1; min-width: 260px; }
+  .hero h1 { font-size: 2.4rem; line-height: 1.15; margin-bottom: 8px; }
+  .hero .role { font-size: 1.15rem; color: var(--accent); font-weight: 600; margin-bottom: 14px; }
+  .hero .summary-short { color: var(--muted); max-width: 640px; }
+  .contact-row { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 22px; }
+  .chip {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    padding: 8px 14px;
+    border-radius: 999px;
+    font-size: 0.92rem;
+    color: var(--text);
+  }
+  .chip:hover { border-color: var(--accent); text-decoration: none; }
+
+  /* Sections */
+  section { padding: 56px 0; }
+  section:nth-of-type(even) { background: var(--surface); }
+  h2 {
+    font-size: 1.7rem;
+    margin-bottom: 28px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+  h2::before {
+    content: "";
+    width: 6px; height: 28px;
+    background: var(--accent);
+    border-radius: 3px;
+  }
+
+  .about p { max-width: 780px; color: var(--muted); font-size: 1.05rem; }
+
+  /* Stats */
+  .stats {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 18px;
+    margin-top: 30px;
+  }
+  .stat {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 22px;
+    text-align: center;
+    box-shadow: var(--shadow);
+  }
+  .stat .num { font-size: 2rem; font-weight: 700; color: var(--accent); }
+  .stat .label { color: var(--muted); font-size: 0.92rem; }
+
+  /* Skills */
+  .skills-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 20px;
+  }
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 24px;
+    box-shadow: var(--shadow);
+  }
+  .section:nth-of-type(even) .card { background: var(--bg); }
+  .card h3 { font-size: 1.05rem; margin-bottom: 14px; }
+  .tags { display: flex; flex-wrap: wrap; gap: 8px; }
+  .tag {
+    background: var(--accent-soft);
+    color: var(--accent);
+    padding: 5px 12px;
+    border-radius: 8px;
+    font-size: 0.88rem;
+    font-weight: 500;
+  }
+  .tag.neutral { background: var(--bg); color: var(--text); border: 1px solid var(--border); }
+
+  .progress-item { margin-bottom: 14px; }
+  .progress-item:last-child { margin-bottom: 0; }
+  .progress-head { display: flex; justify-content: space-between; font-size: 0.92rem; margin-bottom: 6px; }
+  .progress-bar { height: 8px; background: var(--border); border-radius: 999px; overflow: hidden; }
+  .progress-fill { height: 100%; background: var(--accent); border-radius: 999px; }
+
+  /* Timeline */
+  .timeline { position: relative; padding-left: 30px; }
+  .timeline::before {
+    content: "";
+    position: absolute; left: 8px; top: 6px; bottom: 6px;
+    width: 2px; background: var(--border);
+  }
+  .job { position: relative; margin-bottom: 30px; }
+  .job:last-child { margin-bottom: 0; }
+  .job::before {
+    content: "";
+    position: absolute; left: -27px; top: 8px;
+    width: 14px; height: 14px; border-radius: 50%;
+    background: var(--accent);
+    border: 3px solid var(--surface);
+    box-shadow: 0 0 0 2px var(--accent);
+  }
+  .job-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 24px;
+    box-shadow: var(--shadow);
+  }
+  .job-head {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 6px 16px;
+    margin-bottom: 12px;
+  }
+  .job-title { font-size: 1.15rem; font-weight: 700; }
+  .job-company { color: var(--accent); font-weight: 600; font-size: 0.98rem; }
+  .job-period {
+    color: var(--muted);
+    font-size: 0.9rem;
+    background: var(--bg);
+    padding: 4px 12px;
+    border-radius: 999px;
+    border: 1px solid var(--border);
+    white-space: nowrap;
+    align-self: flex-start;
+  }
+  .job ul { padding-left: 20px; color: var(--muted); }
+  .job li { margin-bottom: 6px; }
+
+  /* Education / Languages / Tools */
+  .split {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+  }
+  .card h4 { font-size: 1rem; color: var(--accent); margin-bottom: 6px; }
+  .card p, .card li { color: var(--muted); }
+  .card ul { padding-left: 18px; }
+
+  /* Contact */
+  .contact-box {
+    text-align: center;
+    background: linear-gradient(135deg, var(--accent), #4f8cf7);
+    color: #fff;
+    border-radius: var(--radius);
+    padding: 44px 24px;
+    box-shadow: var(--shadow);
+  }
+  .contact-box h2 { justify-content: center; color: #fff; margin-bottom: 10px; }
+  .contact-box h2::before { background: #fff; }
+  .contact-box p { opacity: 0.92; margin-bottom: 22px; }
+  .contact-box a.btn {
+    display: inline-block;
+    background: #fff;
+    color: var(--accent);
+    padding: 12px 26px;
+    border-radius: 999px;
+    font-weight: 600;
+    margin: 6px;
+  }
+  .contact-box a.btn.outline {
+    background: transparent;
+    color: #fff;
+    border: 2px solid #fff;
+  }
+  .contact-box a.btn:hover { text-decoration: none; opacity: 0.9; }
+
+  footer {
+    text-align: center;
+    color: var(--muted);
+    font-size: 0.88rem;
+    padding: 26px 0 36px;
+  }
+
+  .theme-toggle {
+    background: var(--bg);
+    border: 1px solid var(--border);
+    color: var(--text);
+    border-radius: 999px;
+    padding: 6px 12px;
+    cursor: pointer;
+    font-size: 0.85rem;
+  }
+
+  @media (max-width: 640px) {
+    .hero h1 { font-size: 1.9rem; }
+    .nav-links { gap: 12px; }
+    .nav-links li:nth-child(n+5) { display: none; }
+    .job-period { white-space: normal; }
+  }
+
+  @media print {
+    nav, .theme-toggle, .contact-box { display: none !important; }
+    body { background: #fff; color: #000; }
+    .card, .job-card, .stat { box-shadow: none; }
+    section { padding: 24px 0; }
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="container">
+    <div class="brand">Venkatraman Se</div>
+    <ul class="nav-links">
+      <li><a href="#about" class="active">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#tools">Tools</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">Theme</button>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="container hero-inner">
+    <div class="avatar" aria-hidden="true">VS</div>
+    <div class="hero-text">
+      <h1>Venkatraman Se</h1>
+      <div class="role">OTC Accounts Receivable | Process Lead</div>
+      <p class="summary-short">
+        Over 7.5 years of end-to-end experience in Order-to-Cash (OTC) and Accounts Receivable, from customer master data
+        and billing through collections, reconciliation and month-end reporting.
+      </p>
+      <div class="contact-row">
+        <a class="chip" href="mailto:Venkat.rp7@gmail.com">Venkat.rp7@gmail.com</a>
+        <a class="chip" href="tel:+919884790063">+91 98847 90063</a>
+        <a class="chip" href="#experience">View Experience</a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section id="about" class="about">
+  <div class="container">
+    <h2>About Me</h2>
+    <p>
+      I am an OTC Accounts Receivable professional with hands-on experience across the full process life cycle. I have
+      taken part in multiple offshore knowledge transfers and successful go-lives, and I handle European, Latin American
+      and Indian B2B customers. I attend operational client calls and focus on building trust and maintaining a strong
+      working relationship with clients and internal teams.
+    </p>
+
+    <div class="stats">
+      <div class="stat"><div class="num">7.5+</div><div class="label">Years of Experience</div></div>
+      <div class="stat"><div class="num">98%</div><div class="label">Error-Free Daily Production</div></div>
+      <div class="stat"><div class="num">36</div><div class="label">Largest Team Handled</div></div>
+      <div class="stat"><div class="num">3</div><div class="label">Organizations</div></div>
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="container">
+    <h2>Core Skills</h2>
+    <div class="skills-grid">
+      <div class="card">
+        <h3>Process Expertise</h3>
+        <div class="progress-item">
+          <div class="progress-head"><span>OTC / Accounts Receivable</span><span>95%</span></div>
+          <div class="progress-bar"><div class="progress-fill" style="width:95%"></div></div>
+        </div>
+        <div class="progress-item">
+          <div class="progress-head"><span>Collections & Disputes</span><span>90%</span></div>
+          <div class="progress-bar"><div class="progress-fill" style="width:90%"></div></div>
+        </div>
+        <div class="progress-item">
+          <div class="progress-head"><span>Reconciliation & Cash Application</span><span>92%</span></div>
+          <div class="progress-bar"><div class="progress-fill" style="width:92%"></div></div>
+        </div>
+        <div class="progress-item">
+          <div class="progress-head"><span>Month-End & SLA Reporting</span><span>88%</span></div>
+          <div class="progress-bar"><div class="progress-fill" style="width:88%"></div></div>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>Professional Strengths</h3>
+        <div class="tags">
+          <span class="tag">Effective Decisiveness</span>
+          <span class="tag">Planning</span>
+          <span class="tag">Time Management</span>
+          <span class="tag">Mentoring</span>
+          <span class="tag">Problem-Solving</span>
+          <span class="tag">Interpersonal Skills</span>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>Operations & Methodology</h3>
+        <div class="tags">
+          <span class="tag neutral">Operation Maturity 4.0</span>
+          <span class="tag neutral">SIPOC</span>
+          <span class="tag neutral">SLA / KPI Reporting</span>
+          <span class="tag neutral">Control Charts</span>
+          <span class="tag neutral">Best Practices</span>
+          <span class="tag neutral">Process Automation</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="experience">
+  <div class="container">
+    <h2>Work Experience</h2>
+    <div class="timeline">
+
+      <div class="job">
+        <div class="job-card">
+          <div class="job-head">
+            <div>
+              <div class="job-title">Process Lead</div>
+              <div class="job-company">Capgemini Technology Services India Limited</div>
+            </div>
+            <span class="job-period">Dec 2021 – May 2023</span>
+          </div>
+          <ul>
+            <li>Performed OTC collection activities to recover debt from customers.</li>
+            <li>Understood end-to-end OTC client business operations and the value delivered to the client.</li>
+            <li>Carried out reconciliations, settlements and other accounting activities, including cash allocation to the correct accounts.</li>
+            <li>Identified issues driving account delinquency and discussed them with management.</li>
+            <li>Worked with internal departments to resolve disputes by raising inquiries according to dispute type.</li>
+            <li>Aligned with process SLA targets and worked with the manager to drive month-end and year-end goals.</li>
+            <li>Resolved client billing problems and rescued delinquent receivables through timely, customer-focused service.</li>
+            <li>Conducted RKT sessions for team members, handled weekly operational calls and led team calls with client cross-training.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="job">
+        <div class="job-card">
+          <div class="job-head">
+            <div>
+              <div class="job-title">Process Analyst</div>
+              <div class="job-company">HCL Technologies Limited</div>
+            </div>
+            <span class="job-period">Jan 2020 – Dec 2021</span>
+          </div>
+          <ul>
+            <li>Worked directly with customers to resolve queries through email and calls.</li>
+            <li>Set up contracts and performed quality checks for the team.</li>
+            <li>Led weekly team calls, coordinated with the team and provided knowledge transfer for updates.</li>
+            <li>Attended daily Genesis calls for customer queries and maintained the quality tracker with reporting to the manager.</li>
+            <li>Connected weekly with the relationship manager on error and escalation management.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="job">
+        <div class="job-card">
+          <div class="job-head">
+            <div>
+              <div class="job-title">Associate</div>
+              <div class="job-company">Accenture India Private Limited</div>
+            </div>
+            <span class="job-period">Nov 2015 – Nov 2019</span>
+          </div>
+          <ul>
+            <li>Processed cash application requests and allocated remittances to invoice matching.</li>
+            <li>Maintained daily production with 98% error-free output and met weekly and monthly targets at 100%.</li>
+            <li>Reassigned allocations across the team and took ad-hoc tasks from the team lead for urgent requirements.</li>
+            <li>Performed self-audits and cross-audits after each process cycle.</li>
+            <li>Identified unapplied and unidentified payments and resolved them with the collections team.</li>
+            <li>Acted as a subject matter expert, delivering training on process and operation maturity.</li>
+            <li>Prepared monthly client SLA and KPI reports and conducted daily team huddles and floor OM reviews.</li>
+            <li>Handled escalation emails, weekly operations calls with the client, and team handling during lead absences (36-member team).</li>
+          </ul>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section id="tools">
+  <div class="container">
+    <h2>Tools & Platforms</h2>
+    <div class="tags">
+      <span class="tag">SAP</span>
+      <span class="tag">Oracle</span>
+      <span class="tag">Citrix Mainframe</span>
+      <span class="tag">Microsoft Excel</span>
+    </div>
+  </div>
+</section>
+
+<section id="education">
+  <div class="container">
+    <h2>Education & Languages</h2>
+    <div class="split">
+      <div class="card">
+        <h4>Bachelor of Computer Applications (BCA)</h4>
+        <p>2012</p>
+        <p>Sri Chandrasekharendra Saraswathi Viswa Mahavidyalaya</p>
+      </div>
+      <div class="card">
+        <h4>Languages</h4>
+        <ul>
+          <li>English: Intermediate</li>
+          <li>Tamil: Fluent</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="container">
+    <div class="contact-box">
+      <h2>Let's Connect</h2>
+      <p>Open to discussing Accounts Receivable, OTC and process operations opportunities.</p>
+      <a class="btn" href="mailto:Venkat.rp7@gmail.com">Send Email</a>
+      <a class="btn outline" href="tel:+919884790063">Call Me</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    &copy; <span id="year"></span> Venkatraman Se. All rights reserved.
+  </div>
+</footer>
+
+<script>
+  // Current year
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  // Theme toggle (light / dark), defaults to system preference
+  const root = document.documentElement;
+  const toggle = document.getElementById('themeToggle');
+  toggle.addEventListener('click', () => {
+    const current = root.getAttribute('data-theme');
+    const isDark = current === 'dark' || (!current && window.matchMedia('(prefers-color-scheme: dark)').matches);
+    root.setAttribute('data-theme', isDark ? 'light' : 'dark');
+  });
+
+  // Highlight active nav link while scrolling
+  const links = document.querySelectorAll('.nav-links a');
+  const sections = [...links].map(a => document.querySelector(a.getAttribute('href')));
+  window.addEventListener('scroll', () => {
+    let index = 0;
+    sections.forEach((sec, i) => {
+      if (sec && sec.getBoundingClientRect().top <= 120) index = i;
+    });
+    links.forEach((a, i) => a.classList.toggle('active', i === index));
+  });
+</script>
+
+</body>
+</html>
